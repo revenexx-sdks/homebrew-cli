@@ -7,30 +7,30 @@ class Revenexx < Formula
   # Homebrew style: no trailing period, and never lead with the formula name.
   desc "Command-line interface for the Revenexx platform"
   homepage "https://github.com/revenexx-sdks/cli"
-  version "0.8.1"
+  version "0.8.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/revenexx-sdks/cli/releases/download/v#{version}/revenexx-darwin-arm64"
-      sha256 "8be8dd7864c86ab4f68cb9dcd9090b5d7c26cd010f0736de995bedcf79e802a6"
+      sha256 "c346afa85808817563aa62418976b4b8044bd2c75b72b1c16835015650177df7"
     end
 
     on_intel do
       url "https://github.com/revenexx-sdks/cli/releases/download/v#{version}/revenexx-darwin-x64"
-      sha256 "a347eedca93761ed790b1ce2d7d65fd86c532fbee653d81d15443ffd6b313e15"
+      sha256 "fa62727ef8bd70280434549b88c1e79ddcebeece4ac1c34adbdea5d411eace7d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/revenexx-sdks/cli/releases/download/v#{version}/revenexx-linux-arm64"
-      sha256 "7febef30333337c271f61a89a956132c2b756bfa0751603493eacf9dc42f4fe4"
+      sha256 "93f8727f943c6cdabe6e41696f9e9a8543f4d3e7846abd43aae6cb726f5a8d44"
     end
 
     on_intel do
       url "https://github.com/revenexx-sdks/cli/releases/download/v#{version}/revenexx-linux-x64"
-      sha256 "b3d153f371004450fa72c474973c24b367baf7e93153d681595dfd1d11b475ff"
+      sha256 "7076e653c20367695014d67f1f75fb696e684385f92838df179f8147a3fb764b"
     end
   end
 
